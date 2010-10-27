@@ -1,1 +1,3 @@
-Welcome to the ibus wiki!
+This is a forked repository. Have a look at
+        "phuang's ibus wiki":/phuang/ibus
+        for more information.
