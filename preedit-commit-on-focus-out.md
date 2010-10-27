@@ -1,3 +1,6 @@
+Previous commits: <br />
+[[http://github.com/fujiwarat/ibus/commit/8ee38642d8e0b861cf03d60374a3462de201d16a]] <br />
+[[http://github.com/fujiwarat/ibus/commit/0211cdaa80721aac1aade8c76c90ace9c9ccce3d]]
 
 Discussion Log:
 <pre>
