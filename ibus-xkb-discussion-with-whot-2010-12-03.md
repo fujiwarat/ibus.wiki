@@ -1,6 +1,7 @@
 <pre>
 Summary:
 http://who-t.net/ibus.txt
+http://live.gnome.org/GnomeShell/Design/Guidelines/SystemStatus/InputLanguage
 
 **** Fri Dec  3 12:25:04 2010
 12 03 12:25:04 &lt;whot&gt;	yep
