@@ -4,11 +4,6 @@ http://who-t.net/ibus.txt
 http://live.gnome.org/GnomeShell/Design/Guidelines/SystemStatus/InputLanguage
 
 **** Fri Dec  3 12:25:04 2010
-12 03 12:25:04 &lt;whot&gt;	yep
-12 03 12:25:28 &lt;fujiwarat&gt;	I live in #fedora-desktop and #devel and #eng-i18n.
-12 03 12:25:51 &lt;whot&gt;	ah, cool. I'm on #devel and #fedora-desktop as well, I think
-12 03 12:25:54 &lt;whot&gt;	too many channels :)
-12 03 12:26:03 &lt;fujiwarat&gt;	Great.
 12 03 12:26:34 &lt;whot&gt;	so, ibus now transparently wraps xkb layouts, right?
 12 03 12:26:42 &lt;whot&gt;	at least that's how it looks like (though I couldn't get it to work yet)
 12 03 12:27:37 &lt;fujiwarat&gt;	Yes, the original request was users want to choose layouts and input-methods in ibus.
